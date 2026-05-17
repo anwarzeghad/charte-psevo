@@ -1,0 +1,1392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PSEVO — Brand Guidelines (PDF)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#FF2D0A;
+  --orange-deep:#C2200A;
+  --orange-soft:#FFD9CF;
+  --navy:#0B132B;
+  --navy-soft:#172044;
+  --paper:#F4F1EC;
+  --paper-2:#EAE5DD;
+  --ink:#0B132B;
+  --mute:#6E7385;
+  --rule:#172044;
+  --rule-soft:rgba(11,19,43,.12);
+  --font-logo:'Oxanium', system-ui, sans-serif;
+  --font-display:'Barlow Condensed', system-ui, sans-serif;
+  --font-impact:'Barlow Condensed', system-ui, sans-serif;
+  --font-body:'Barlow', system-ui, sans-serif;
+  --font-mono:'JetBrains Mono', ui-monospace, monospace;
+  --max:1400px;
+  --pad:clamp(20px,4vw,72px);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-body);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+.mono{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.mute{color:var(--mute)}
+.display{font-family:var(--font-display);letter-spacing:-0.01em}
+.impact{font-family:var(--font-impact);text-transform:uppercase;letter-spacing:.005em}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+section{padding:96px 0;border-top:1px solid var(--rule-soft);position:relative}
+section:first-of-type{border-top:0}
+
+.section-head{display:grid;grid-template-columns:120px 1fr;gap:32px;align-items:baseline;margin-bottom:64px}
+.section-num{font-family:var(--font-mono);font-size:13px;color:var(--orange);letter-spacing:.1em}
+.section-title{font-family:var(--font-display);font-size:clamp(48px,6vw,84px);font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.9;margin:0;text-wrap:balance}
+.section-sub{margin-top:18px;max-width:62ch;color:var(--navy);opacity:.78;font-size:17px;line-height:1.55;font-weight:400}
+
+.kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-weight:500}
+.label{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+
+/* ---------- LOGO SVG ---------- */
+.psevo{display:block}
+.psevo .cls-1{fill:var(--orange)}
+.psevo .cls-2{fill:var(--navy)}
+.psevo.reverse .cls-2{fill:var(--paper)}
+.psevo.reverse .cls-1{fill:var(--orange)}
+.psevo.mono-navy .cls-1,.psevo.mono-navy .cls-2{fill:var(--navy)}
+.psevo.mono-paper .cls-1,.psevo.mono-paper .cls-2{fill:var(--paper)}
+.psevo.mono-orange .cls-1,.psevo.mono-orange .cls-2{fill:var(--orange)}
+
+/* ============ COVER ============ */
+.cover{
+  min-height:100vh;
+  background:var(--paper);
+  padding:48px var(--pad);
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  border-top:0;
+  position:relative;
+  overflow:hidden;
+}
+.cover-bar{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)
+}
+.cover-bar .dot{display:inline-block;width:8px;height:8px;background:var(--orange);margin-right:10px;transform:translateY(-1px)}
+.cover-body{display:grid;align-content:center;padding:8vh 0}
+.cover-eyebrow{font-family:var(--font-mono);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:32px}
+.cover-title{
+  font-family:var(--font-display);
+  font-size:clamp(84px,15vw,240px);
+  line-height:.86;
+  letter-spacing:.005em;
+  font-weight:900;
+  text-transform:uppercase;
+  margin:0;
+  color:var(--navy);
+}
+.cover-title em{font-style:normal;color:var(--orange)}
+.cover-lede{
+  margin-top:40px;
+  max-width:60ch;
+  font-size:clamp(18px,1.5vw,22px);
+  line-height:1.5;
+  color:var(--navy);opacity:.82;
+}
+.cover-foot{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  border-top:1px solid var(--rule-soft);
+  padding-top:24px;
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase
+}
+.cover-foot div span{display:block;color:var(--mute);margin-bottom:6px}
+.cover-foot div b{font-weight:600;color:var(--ink);letter-spacing:.06em}
+.cover-mark{
+  position:absolute;
+  right:calc(var(--pad) * -0.3);
+  top:14vh;
+  width:62vw;max-width:920px;
+  opacity:.06;
+  pointer-events:none;
+}
+
+/* ============ LOGO STAGE ============ */
+.logo-stage{
+  background:var(--paper-2);
+  border-radius:4px;
+  padding:80px 56px;
+  display:grid;place-items:center;
+  position:relative;
+  overflow:hidden;
+}
+.logo-stage.dark{background:var(--navy)}
+.logo-stage.orange{background:var(--orange)}
+.logo-stage .tag{position:absolute;top:16px;left:20px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.logo-stage.dark .tag,.logo-stage.orange .tag{color:rgba(255,255,255,.55)}
+.logo-stage svg{width:min(560px,80%);height:auto}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:880px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+
+/* helpers */
+.divider{height:1px;background:var(--rule-soft);margin:80px 0}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule-soft);padding:6px 12px;border-radius:999px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.pill .sw{width:10px;height:10px;border-radius:2px;background:var(--orange)}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+COVER
+============================================================ -->
+<section class="cover" data-screen-label="01 Cover">
+  <div class="cover-mark" aria-hidden="true">
+    <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#0B132B" d="M184.9,36.5l-34.8,-34.8l-34.8,34.8l-34.8,34.8l-34.8,34.8L11.1,140.8l34.8,34.8l34.8,34.8l34.8,34.8l34.8,-34.8l34.8,34.8l34.8,-34.8l34.8,-34.8l34.8,-34.8l-104.3,-104.3Zm0,139.1l-34.8,-34.8l-34.8,34.8l-34.8,-34.8l34.8,-34.8l34.8,-34.8l34.8,34.8l34.8,34.8l-34.8,34.8Z"/>
+    </svg>
+  </div>
+
+  <header class="cover-bar">
+    <span><span class="dot"></span>PSEVO / Identity</span>
+    <span>Guidelines v1.0 — May 2026</span>
+  </header>
+
+  <div class="cover-body">
+    <div class="cover-eyebrow">— HSE Platform · PSE Classification</div>
+    <h1 class="cover-title">Brand<br/>guidelines<em>.</em></h1>
+    <p class="cover-lede">The visual identity system of <b>PSEVO</b> — a risk classification platform for <b>Prevention, Health, Safety and Environment</b>. Logo, palette, typography, grid and applications: a rigorous framework to carry a message that leaves no room for approximation.</p>
+  </div>
+
+  <footer class="cover-foot">
+    <div><span>Brand</span><b>PSEVO</b></div>
+    <div><span>Domain</span><b>HSE — PSE</b></div>
+    <div><span>Version</span><b>1.0 — 05.2026</b></div>
+    <div><span>Reference</span><b>PSV-BG-01</b></div>
+  </footer>
+</section>
+
+<!-- Reusable SVG templates -->
+<template id="logo-svg">
+  <svg class="psevo" viewBox="0 0 1080 388.8" xmlns="http://www.w3.org/2000/svg" aria-label="PSEVO">
+    <path class="cls-2" d="M309.3,289.6V99.2h91.6c30,0,45,15,45,45v36.7c0,29.8-15,44.7-45,44.7h-57.9v64h-33.7Zm33.7-94.6h57.1c8.1,0,12.1-4,12.1-12.1v-41.1c0-7.9-4-11.9-12.1-11.9h-57.1v65.1Z"/>
+    <path class="cls-2" d="M456,276.9v-17.9h85.3c8.1,0,12.1-4,12.1-11.9v-21c0-7-3.1-11.1-9.4-12.4l-56-11.3c-21.3-4.2-32-18.6-32-43v-15.2c0-30,15-45,45-45h64.3l16.3,12.7v17.9h-79.7c-8.1,0-12.1,4-12.1,11.9v18.5c0,7,3.1,11.1,9.4,12.4l56,11c21.3,4.4,32,18.8,32,43v17.9c0,30-15,45-45,45h-69.8l-16.3-12.7Z"/>
+    <path class="cls-2" d="M601.2,289.6V99.2h128v30.6h-94.4v45.8h86.1v30.6h-86.1v52.7h94.4v30.6h-128Z"/>
+    <path class="cls-2" d="M738.8,105.8l4.4-6.6h29.2l47.2,159.8h5.2l47.2-159.8h29.5l4.1,6.6-56.3,183.8h-54.6l-56-183.8Z"/>
+    <path class="cls-2" d="M915.8,244.6v-100.4c0-30,15-45,45-45h63.2c30,0,45,15,45,45v100.4c0,30-15,45-45,45h-63.2c-30,0-45-15-45-45Zm33.7,2.5c0,7.9,4,11.9,12.1,11.9h61.5c8.1,0,12.1-4,12.1-11.9v-105.4c0-7.9-4-11.9-12.1-11.9h-61.5c-8.1,0-12.1,4-12.1,11.9v105.4Z"/>
+    <path class="cls-1" d="M184.9,107.5l-34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8L11.1,211.8l34.8,34.8,34.8,34.8,34.8,34.8,34.8-34.8,34.8,34.8,34.8-34.8,34.8-34.8,34.8-34.8-104.3-104.3Zm0,139.1l-34.8-34.8-34.8,34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8,34.8,34.8,34.8-34.8,34.8Z"/>
+  </svg>
+</template>
+<template id="mark-svg">
+  <svg class="psevo psevo-mark" viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg" aria-label="PSEVO symbol">
+    <path class="cls-1" d="M184.9,36.5l-34.8,-34.8l-34.8,34.8l-34.8,34.8l-34.8,34.8L11.1,140.8l34.8,34.8l34.8,34.8l34.8,34.8l34.8,-34.8l34.8,34.8l34.8,-34.8l34.8,-34.8l34.8,-34.8l-104.3,-104.3Zm0,139.1l-34.8,-34.8l-34.8,34.8l-34.8,-34.8l34.8,-34.8l34.8,-34.8l34.8,34.8l34.8,34.8l-34.8,34.8Z"/>
+  </svg>
+</template>
+<template id="wordmark-svg">
+  <svg class="psevo" viewBox="309 80 770 230" xmlns="http://www.w3.org/2000/svg" aria-label="PSEVO wordmark">
+    <path class="cls-2" d="M309.3,289.6V99.2h91.6c30,0,45,15,45,45v36.7c0,29.8-15,44.7-45,44.7h-57.9v64h-33.7Zm33.7-94.6h57.1c8.1,0,12.1-4,12.1-12.1v-41.1c0-7.9-4-11.9-12.1-11.9h-57.1v65.1Z"/>
+    <path class="cls-2" d="M456,276.9v-17.9h85.3c8.1,0,12.1-4,12.1-11.9v-21c0-7-3.1-11.1-9.4-12.4l-56-11.3c-21.3-4.2-32-18.6-32-43v-15.2c0-30,15-45,45-45h64.3l16.3,12.7v17.9h-79.7c-8.1,0-12.1,4-12.1,11.9v18.5c0,7,3.1,11.1,9.4,12.4l56,11c21.3,4.4,32,18.8,32,43v17.9c0,30-15,45-45,45h-69.8l-16.3-12.7Z"/>
+    <path class="cls-2" d="M601.2,289.6V99.2h128v30.6h-94.4v45.8h86.1v30.6h-86.1v52.7h94.4v30.6h-128Z"/>
+    <path class="cls-2" d="M738.8,105.8l4.4-6.6h29.2l47.2,159.8h5.2l47.2-159.8h29.5l4.1,6.6-56.3,183.8h-54.6l-56-183.8Z"/>
+    <path class="cls-2" d="M915.8,244.6v-100.4c0-30,15-45,45-45h63.2c30,0,45,15,45,45v100.4c0,30-15,45-45,45h-63.2c-30,0-45-15-45-45Zm33.7,2.5c0,7.9,4,11.9,12.1,11.9h61.5c8.1,0,12.1-4,12.1-11.9v-105.4c0-7.9-4-11.9-12.1-11.9h-61.5c-8.1,0-12.1,4-12.1,11.9v105.4Z"/>
+  </svg>
+</template>
+
+<script>
+  function mountLogos(){
+    document.querySelectorAll('[data-logo]').forEach(el=>{
+      if (el.dataset.mounted) return;
+      const id = el.getAttribute('data-logo')+'-svg';
+      const tpl = document.getElementById(id);
+      if (!tpl) return;
+      const node = tpl.content.cloneNode(true);
+      const variant = el.getAttribute('data-variant');
+      if (variant){
+        const svg = node.querySelector('svg');
+        variant.split(' ').forEach(v=>svg.classList.add(v));
+      }
+      el.appendChild(node);
+      el.dataset.mounted = '1';
+    });
+  }
+  document.addEventListener('DOMContentLoaded',mountLogos);
+</script>
+
+<!-- ============================================================
+02 — THE LOGO
+============================================================ -->
+<section data-screen-label="02 The Logo">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">02 — Identity</div>
+      <div>
+        <h2 class="section-title">The logo.</h2>
+        <p class="section-sub">The PSEVO logo combines two inseparable elements: a <b>symbol</b> — an upward arrow set inside a directional diamond, evoking <b>fire and evolution</b> — and a <b>wordmark</b> in Oxanium uppercase. Together, they sign the PSEVO brand.</p>
+      </div>
+    </header>
+
+    <div class="logo-stage" style="padding:120px 56px;margin-bottom:24px">
+      <span class="tag">Primary logo — horizontal lockup</span>
+      <div data-logo="logo"></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="logo-stage">
+        <span class="tag">Symbol — standalone</span>
+        <div data-logo="mark" style="width:42%"></div>
+      </div>
+      <div class="logo-stage">
+        <span class="tag">Wordmark — without symbol</span>
+        <div data-logo="wordmark" style="width:78%"></div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:64px">
+      <div>
+        <div class="kicker">A — Symbol</div>
+        <p style="margin-top:12px;max-width:34ch">A directional diamond holding an upward arrow in reserve. The arrow stands for <b>fire</b> — the risk, the energy — and <b>evolution</b>, the upward motion, the mastery.</p>
+      </div>
+      <div>
+        <div class="kicker">B — Wordmark</div>
+        <p style="margin-top:12px;max-width:34ch">Set in <b>Oxanium</b>, semi-technical uppercase with open counters. A modern, technological family, perfectly legible at small screen sizes.</p>
+      </div>
+      <div>
+        <div class="kicker">C — Lockup</div>
+        <p style="margin-top:12px;max-width:34ch">The horizontal lockup is the canonical version. The symbol's height is aligned to the wordmark cap-height. No element may be repositioned.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+03 — CONSTRUCTION & CLEAR SPACE
+============================================================ -->
+<section data-screen-label="03 Construction">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">03 — Construction</div>
+      <div>
+        <h2 class="section-title">Grid &amp;<br/>clear space.</h2>
+        <p class="section-sub">The logo is built on a unit module <span class="mono" style="color:var(--orange)">X</span> equal to the length of one side of the diamond. This unit governs every proportion — drawing, alignment, clear space and minimum sizes.</p>
+      </div>
+    </header>
+
+    <div class="grid-2" style="gap:32px">
+      <!-- construction grid -->
+      <figure style="margin:0;background:var(--paper-2);border-radius:4px;padding:32px;position:relative">
+        <span class="label" style="position:absolute;top:14px;left:18px">Construction — unit X</span>
+        <svg viewBox="0 0 1180 488" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;margin-top:18px">
+          <defs>
+            <pattern id="dots" x="0" y="0" width="34.8" height="34.8" patternUnits="userSpaceOnUse">
+              <circle cx="0" cy="0" r="1" fill="#0B132B" opacity=".25"/>
+            </pattern>
+          </defs>
+          <g transform="translate(50,50)">
+            <rect x="-30" y="-30" width="1090" height="408.8" fill="url(#dots)"/>
+            <!-- light guide lines -->
+            <g stroke="#FF2D0A" stroke-width="1" stroke-dasharray="3 4" opacity=".6" fill="none">
+              <line x1="11.1" y1="0" x2="11.1" y2="388.8"/>
+              <line x1="289.7" y1="0" x2="289.7" y2="388.8"/>
+              <line x1="0" y1="72.7" x2="1080" y2="72.7"/>
+              <line x1="0" y1="316.3" x2="1080" y2="316.3"/>
+              <line x1="0" y1="194.5" x2="1080" y2="194.5"/>
+            </g>
+            <!-- logo -->
+            <g>
+              <path fill="#0B132B" d="M309.3,289.6V99.2h91.6c30,0,45,15,45,45v36.7c0,29.8-15,44.7-45,44.7h-57.9v64h-33.7Zm33.7-94.6h57.1c8.1,0,12.1-4,12.1-12.1v-41.1c0-7.9-4-11.9-12.1-11.9h-57.1v65.1Z"/>
+              <path fill="#0B132B" d="M456,276.9v-17.9h85.3c8.1,0,12.1-4,12.1-11.9v-21c0-7-3.1-11.1-9.4-12.4l-56-11.3c-21.3-4.2-32-18.6-32-43v-15.2c0-30,15-45,45-45h64.3l16.3,12.7v17.9h-79.7c-8.1,0-12.1,4-12.1,11.9v18.5c0,7,3.1,11.1,9.4,12.4l56,11c21.3,4.4,32,18.8,32,43v17.9c0,30-15,45-45,45h-69.8l-16.3-12.7Z"/>
+              <path fill="#0B132B" d="M601.2,289.6V99.2h128v30.6h-94.4v45.8h86.1v30.6h-86.1v52.7h94.4v30.6h-128Z"/>
+              <path fill="#0B132B" d="M738.8,105.8l4.4-6.6h29.2l47.2,159.8h5.2l47.2-159.8h29.5l4.1,6.6-56.3,183.8h-54.6l-56-183.8Z"/>
+              <path fill="#0B132B" d="M915.8,244.6v-100.4c0-30,15-45,45-45h63.2c30,0,45,15,45,45v100.4c0,30-15,45-45,45h-63.2c-30,0-45-15-45-45Zm33.7,2.5c0,7.9,4,11.9,12.1,11.9h61.5c8.1,0,12.1-4,12.1-11.9v-105.4c0-7.9-4-11.9-12.1-11.9h-61.5c-8.1,0-12.1,4-12.1,11.9v105.4Z"/>
+              <path fill="#FF2D0A" d="M184.9,107.5l-34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8L11.1,211.8l34.8,34.8,34.8,34.8,34.8,34.8,34.8-34.8,34.8,34.8,34.8-34.8,34.8-34.8,34.8-34.8-104.3-104.3Zm0,139.1l-34.8-34.8-34.8,34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8,34.8,34.8,34.8-34.8,34.8Z"/>
+            </g>
+            <!-- measurement labels -->
+            <g font-family="JetBrains Mono, monospace" font-size="14" fill="#FF2D0A">
+              <text x="60" y="-10">X</text>
+              <text x="95" y="-10">X</text>
+              <text x="130" y="-10">X</text>
+              <text x="165" y="-10">X</text>
+              <text x="200" y="-10">X</text>
+              <text x="235" y="-10">X</text>
+              <text x="270" y="-10">X</text>
+              <text x="-22" y="98">X</text>
+              <text x="-22" y="133">X</text>
+              <text x="-22" y="168">X</text>
+              <text x="-22" y="203">X</text>
+              <text x="-22" y="238">X</text>
+              <text x="-22" y="273">X</text>
+              <text x="-22" y="308">X</text>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="mono" style="margin-top:18px;color:var(--mute)">Fig. 01 — Unit X = side of the diamond (34.8 u)</figcaption>
+      </figure>
+
+      <!-- clearspace -->
+      <figure style="margin:0;background:var(--paper-2);border-radius:4px;padding:32px;position:relative">
+        <span class="label" style="position:absolute;top:14px;left:18px">Clear space — 1 X</span>
+        <svg viewBox="0 0 1280 588" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;margin-top:18px">
+          <g transform="translate(100,100)">
+            <!-- clear zone -->
+            <rect x="-69.6" y="-69.6" width="1219.2" height="528" fill="none" stroke="#FF2D0A" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <!-- corner X labels -->
+            <g font-family="JetBrains Mono,monospace" font-size="20" fill="#FF2D0A">
+              <text x="-92" y="-30">X</text>
+              <text x="1158" y="-30">X</text>
+              <text x="-92" y="488">X</text>
+              <text x="1158" y="488">X</text>
+            </g>
+            <g>
+              <path fill="#0B132B" d="M309.3,289.6V99.2h91.6c30,0,45,15,45,45v36.7c0,29.8-15,44.7-45,44.7h-57.9v64h-33.7Zm33.7-94.6h57.1c8.1,0,12.1-4,12.1-12.1v-41.1c0-7.9-4-11.9-12.1-11.9h-57.1v65.1Z"/>
+              <path fill="#0B132B" d="M456,276.9v-17.9h85.3c8.1,0,12.1-4,12.1-11.9v-21c0-7-3.1-11.1-9.4-12.4l-56-11.3c-21.3-4.2-32-18.6-32-43v-15.2c0-30,15-45,45-45h64.3l16.3,12.7v17.9h-79.7c-8.1,0-12.1,4-12.1,11.9v18.5c0,7,3.1,11.1,9.4,12.4l56,11c21.3,4.4,32,18.8,32,43v17.9c0,30-15,45-45,45h-69.8l-16.3-12.7Z"/>
+              <path fill="#0B132B" d="M601.2,289.6V99.2h128v30.6h-94.4v45.8h86.1v30.6h-86.1v52.7h94.4v30.6h-128Z"/>
+              <path fill="#0B132B" d="M738.8,105.8l4.4-6.6h29.2l47.2,159.8h5.2l47.2-159.8h29.5l4.1,6.6-56.3,183.8h-54.6l-56-183.8Z"/>
+              <path fill="#0B132B" d="M915.8,244.6v-100.4c0-30,15-45,45-45h63.2c30,0,45,15,45,45v100.4c0,30-15,45-45,45h-63.2c-30,0-45-15-45-45Zm33.7,2.5c0,7.9,4,11.9,12.1,11.9h61.5c8.1,0,12.1-4,12.1-11.9v-105.4c0-7.9-4-11.9-12.1-11.9h-61.5c-8.1,0-12.1,4-12.1,11.9v105.4Z"/>
+              <path fill="#FF2D0A" d="M184.9,107.5l-34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8L11.1,211.8l34.8,34.8,34.8,34.8,34.8,34.8,34.8-34.8,34.8,34.8,34.8-34.8,34.8-34.8,34.8-34.8-104.3-104.3Zm0,139.1l-34.8-34.8-34.8,34.8-34.8-34.8,34.8-34.8,34.8-34.8,34.8,34.8,34.8,34.8-34.8,34.8Z"/>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="mono" style="margin-top:18px;color:var(--mute)">Fig. 02 — Minimum clearance = 1 X around the logo</figcaption>
+      </figure>
+    </div>
+
+    <!-- min sizes -->
+    <div style="margin-top:64px">
+      <div class="kicker">Minimum sizes</div>
+      <h3 style="font-size:24px;font-weight:600;margin:8px 0 24px;letter-spacing:-0.01em">To remain legible.</h3>
+      <div class="grid-3">
+        <div style="background:var(--paper-2);border-radius:4px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;gap:28px">
+          <div data-logo="logo" style="width:200px"></div>
+          <div><div class="mono mute">Print — minimum</div><div style="font-size:22px;font-weight:600;margin-top:4px">28 mm</div></div>
+        </div>
+        <div style="background:var(--paper-2);border-radius:4px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;gap:28px">
+          <div data-logo="logo" style="width:140px"></div>
+          <div><div class="mono mute">Web — minimum</div><div style="font-size:22px;font-weight:600;margin-top:4px">120 px</div></div>
+        </div>
+        <div style="background:var(--paper-2);border-radius:4px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;gap:28px">
+          <div data-logo="mark" style="width:56px"></div>
+          <div><div class="mono mute">Symbol only — favicon</div><div style="font-size:22px;font-weight:600;margin-top:4px">24 px</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+04 — VARIANTS
+============================================================ -->
+<section data-screen-label="04 Variants">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">04 — Variants</div>
+      <div>
+        <h2 class="section-title">Variants.</h2>
+        <p class="section-sub">Four versions of the logo cover every context: color on light, color on dark, monochrome ink, and monochrome paper in reverse. The full-color version takes priority whenever possible.</p>
+      </div>
+    </header>
+
+    <div class="grid-2">
+      <div class="logo-stage" style="padding:80px 40px">
+        <span class="tag">01 — Color / Light ground</span>
+        <div data-logo="logo"></div>
+      </div>
+      <div class="logo-stage dark" style="padding:80px 40px">
+        <span class="tag">02 — Color / Dark ground</span>
+        <div data-logo="logo" data-variant="reverse"></div>
+      </div>
+      <div class="logo-stage" style="padding:80px 40px">
+        <span class="tag">03 — Monochrome Ink</span>
+        <div data-logo="logo" data-variant="mono-navy"></div>
+      </div>
+      <div class="logo-stage dark" style="padding:80px 40px">
+        <span class="tag">04 — Monochrome Reverse</span>
+        <div data-logo="logo" data-variant="mono-paper"></div>
+      </div>
+      <div class="logo-stage orange" style="padding:80px 40px">
+        <span class="tag">05 — On Fire Red</span>
+        <div data-logo="logo" data-variant="mono-paper"></div>
+      </div>
+      <div class="logo-stage" style="padding:80px 40px;background:#fff">
+        <span class="tag">06 — On pure white (print)</span>
+        <div data-logo="logo"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+05 — DON'TS
+============================================================ -->
+<section data-screen-label="05 Don'ts">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">05 — Don'ts</div>
+      <div>
+        <h2 class="section-title">What not<br/>to do.</h2>
+        <p class="section-sub">The logo ships in its final approved versions. Any distortion, recoloring, or recomposition weakens the brand. The following uses are prohibited.</p>
+      </div>
+    </header>
+
+    <div class="grid-3">
+      <figure class="dont">
+        <div class="dont-stage"><div data-logo="logo" style="transform:scaleX(1.45)"></div></div>
+        <figcaption><span class="x">✕</span> Do not stretch or distort.</figcaption>
+      </figure>
+      <figure class="dont">
+        <div class="dont-stage"><div data-logo="logo" style="transform:rotate(-12deg)"></div></div>
+        <figcaption><span class="x">✕</span> Do not rotate the logo.</figcaption>
+      </figure>
+      <figure class="dont">
+        <div class="dont-stage" style="background:linear-gradient(135deg,#7AC,#F0A)"><div data-logo="logo" data-variant="mono-paper"></div></div>
+        <figcaption><span class="x">✕</span> Do not place on a gradient.</figcaption>
+      </figure>
+      <figure class="dont">
+        <div class="dont-stage"><div data-logo="logo" style="filter:drop-shadow(0 8px 0 rgba(0,0,0,.35))"></div></div>
+        <figcaption><span class="x">✕</span> Do not apply effects (shadow, outline…).</figcaption>
+      </figure>
+      <figure class="dont">
+        <div class="dont-stage" style="background:#0B132B"><div data-logo="logo" data-variant="mono-navy"></div></div>
+        <figcaption><span class="x">✕</span> Do not lower the contrast.</figcaption>
+      </figure>
+      <figure class="dont">
+        <div class="dont-stage"><div data-logo="logo" style="--orange:#22C55E"></div></div>
+        <figcaption><span class="x">✕</span> Do not alter the colors.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <style>
+    .dont{margin:0}
+    .dont-stage{background:var(--paper-2);border-radius:4px;padding:48px 32px;display:grid;place-items:center;min-height:160px;overflow:hidden}
+    .dont-stage > div{width:80%;max-width:280px}
+    .dont figcaption{margin-top:14px;font-size:14px;color:var(--navy);display:flex;align-items:flex-start;gap:8px}
+    .dont .x{color:var(--orange);font-weight:800;margin-top:1px}
+  </style>
+</section>
+
+<!-- ============================================================
+06 — COLORS
+============================================================ -->
+<section data-screen-label="06 Colors">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">06 — Palette</div>
+      <div>
+        <h2 class="section-title">Colors.</h2>
+        <p class="section-sub">A tight palette built on two signature colors — <b>Fire Red</b> and <b>Deep Ink</b> — held together by warm neutrals. Fire Red is the accent: it signals, it directs, it never fills an entire surface except in full editorial moments.</p>
+      </div>
+    </header>
+
+    <!-- primary -->
+    <div class="kicker">Primary colors</div>
+    <div class="grid-2" style="margin-top:16px;gap:16px">
+      <div class="swatch big" style="background:#FF2D0A;color:#fff">
+        <div class="sw-tag">01 / Signature</div>
+        <div class="sw-name">Fire Red</div>
+        <div class="sw-vals">
+          <div><span>HEX</span><b>#FF2D0A</b></div>
+          <div><span>RGB</span><b>255&nbsp;45&nbsp;10</b></div>
+          <div><span>CMJN</span><b>0 90 95 0</b></div>
+          <div><span>Pantone</span><b>Red 032 C</b></div>
+        </div>
+      </div>
+      <div class="swatch big" style="background:#0B132B;color:#fff">
+        <div class="sw-tag">02 / Signature</div>
+        <div class="sw-name">Deep Ink</div>
+        <div class="sw-vals">
+          <div><span>HEX</span><b>#0B132B</b></div>
+          <div><span>RGB</span><b>11&nbsp;19&nbsp;43</b></div>
+          <div><span>CMJN</span><b>95 90 50 70</b></div>
+          <div><span>Pantone</span><b>2768 C</b></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- secondary -->
+    <div class="kicker" style="margin-top:48px">Tones &amp; neutrals</div>
+    <div class="grid-4" style="margin-top:16px">
+      <div class="swatch sm" style="background:#C2200A;color:#fff">
+        <div class="sw-name sm">Deep Red</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#C2200A</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#FFD9CF;color:#0B132B">
+        <div class="sw-name sm">Apricot</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#FFD9CF</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#172044;color:#fff">
+        <div class="sw-name sm">Soft Ink</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#172044</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#6E7385;color:#fff">
+        <div class="sw-name sm">Steel</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#6E7385</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#F4F1EC;color:#0B132B;border:1px solid var(--rule-soft)">
+        <div class="sw-name sm">Paper</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#F4F1EC</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#EAE5DD;color:#0B132B">
+        <div class="sw-name sm">Paper&nbsp;2</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#EAE5DD</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#fff;color:#0B132B;border:1px solid var(--rule-soft)">
+        <div class="sw-name sm">Pure White</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#FFFFFF</b></div></div>
+      </div>
+      <div class="swatch sm" style="background:#000;color:#fff">
+        <div class="sw-name sm">Absolute Black</div>
+        <div class="sw-vals sm"><div><span>HEX</span><b>#000000</b></div></div>
+      </div>
+    </div>
+
+    <!-- usage proportions -->
+    <div style="margin-top:64px">
+      <div class="kicker">Recommended balance</div>
+      <div class="bar">
+        <span style="flex:60;background:#F4F1EC;color:#0B132B">Paper · 60%</span>
+        <span style="flex:30;background:#0B132B;color:#fff">Ink · 30%</span>
+        <span style="flex:10;background:#FF2D0A;color:#fff">Fire Red · 10%</span>
+      </div>
+      <p class="mono mute" style="margin-top:12px">60 / 30 / 10 rule — fire red stays an accent: it signals, it alerts.</p>
+    </div>
+  </div>
+  <style>
+    .swatch{border-radius:4px;padding:28px;position:relative;overflow:hidden;min-height:160px;display:flex;flex-direction:column;justify-content:space-between}
+    .swatch.big{min-height:300px;padding:36px}
+    .swatch .sw-tag{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+    .swatch .sw-name{font-size:34px;font-weight:700;letter-spacing:-0.01em;margin-top:auto}
+    .swatch.big .sw-name{font-size:44px}
+    .swatch .sw-name.sm{font-size:18px;font-weight:600;margin-top:0}
+    .swatch .sw-vals{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 24px;margin-top:24px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em}
+    .swatch .sw-vals.sm{grid-template-columns:1fr;margin-top:12px}
+    .swatch .sw-vals span{display:block;opacity:.6;text-transform:uppercase;letter-spacing:.14em;margin-bottom:3px}
+    .swatch .sw-vals b{font-weight:500}
+    .bar{display:flex;border-radius:4px;overflow:hidden;height:64px;margin-top:18px}
+    .bar span{display:flex;align-items:center;padding:0 20px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+  </style>
+</section>
+
+<!-- ============================================================
+07 — TYPOGRAPHY
+============================================================ -->
+<section data-screen-label="07 Typography">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">07 — Typography</div>
+      <div>
+        <h2 class="section-title">Typography.</h2>
+        <p class="section-sub">The typographic system articulates <b>four complementary families</b>: <b>Oxanium</b> for the wordmark, <b>Barlow Condensed</b> for software display headings, <b>Barlow</b> for body copy and interface, <b>JetBrains Mono</b> for technical labels and data.</p>
+      </div>
+    </header>
+
+    <!-- Oxanium — logo display -->
+    <div class="typeblock">
+      <aside>
+        <div class="kicker">A — Wordmark</div>
+        <div class="font-name" style="font-family:'Oxanium'">Oxanium</div>
+        <p class="font-desc">A technological family with semi-rounded uppercase, used <b>exclusively for the PSEVO wordmark</b> and occasionally for key figures or high-impact editorial headers. Reserved for identity.</p>
+        <div class="pillrow">
+          <span class="pill"><span class="sw" style="background:var(--navy)"></span>Open source</span>
+          <span class="pill">Google Fonts</span>
+          <span class="pill">SIL OFL</span>
+        </div>
+      </aside>
+      <div class="specimen">
+        <div class="big-aa" style="font-family:'Oxanium';font-weight:700">Aa</div>
+        <div class="weights">
+          <div><span class="mono mute">400 / Regular</span><b style="font-family:'Oxanium';font-weight:400">PREVENTION SAFETY ENV.</b></div>
+          <div><span class="mono mute">600 / SemiBold</span><b style="font-family:'Oxanium';font-weight:600">PREVENTION SAFETY ENV.</b></div>
+          <div><span class="mono mute">700 / Bold</span><b style="font-family:'Oxanium';font-weight:700">PREVENTION SAFETY ENV.</b></div>
+          <div><span class="mono mute">800 / ExtraBold</span><b style="font-family:'Oxanium';font-weight:800">PREVENTION SAFETY ENV.</b></div>
+        </div>
+        <div class="charset" style="font-family:'Oxanium';font-weight:600">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>0123456789 &amp; @ # € . , ! ?</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Barlow Condensed — display impact -->
+    <div class="typeblock">
+      <aside>
+        <div class="kicker">B — Software display</div>
+        <div class="font-name" style="font-family:'Barlow Condensed';font-weight:800">Barlow Condensed</div>
+        <p class="font-desc">Condensed for <b>screen titles, section headers and key figures</b> in the PSEVO software. Always in weights 700–900. Allows dense information without losing legibility.</p>
+        <div class="pillrow">
+          <span class="pill"><span class="sw" style="background:var(--orange)"></span>700 / 800 / 900</span>
+          <span class="pill">Google Fonts</span>
+        </div>
+      </aside>
+      <div class="specimen">
+        <div class="big-aa" style="font-family:'Barlow Condensed';font-weight:900;color:var(--navy)">Aa</div>
+        <div class="weights">
+          <div><span class="mono mute">700 / Bold</span><b style="font-family:'Barlow Condensed';font-weight:700;text-transform:uppercase">Classification PSE</b></div>
+          <div><span class="mono mute">800 / ExtraBold</span><b style="font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase">Classification PSE</b></div>
+          <div><span class="mono mute">900 / Black</span><b style="font-family:'Barlow Condensed';font-weight:900;text-transform:uppercase">Classification PSE</b></div>
+        </div>
+        <div class="charset" style="font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>0123456789</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Barlow — body text -->
+    <div class="typeblock">
+      <aside>
+        <div class="kicker">C — Body text</div>
+        <div class="font-name" style="font-family:'Barlow';font-weight:600">Barlow</div>
+        <p class="font-desc">A neutral, warm sans-serif made for the <b>interface, paragraphs, form labels</b> and all long-form reading in the software. Weights 400–700. Legible from 13 px.</p>
+        <div class="pillrow">
+          <span class="pill"><span class="sw" style="background:var(--navy)"></span>400 / 500 / 600 / 700</span>
+          <span class="pill">Google Fonts</span>
+        </div>
+      </aside>
+      <div class="specimen">
+        <div class="big-aa" style="font-family:'Barlow';font-weight:600;color:var(--navy)">Aa</div>
+        <div class="weights">
+          <div><span class="mono mute">400 / Regular</span><b style="font-family:'Barlow';font-weight:400">The arrow evokes fire and evolution.</b></div>
+          <div><span class="mono mute">500 / Medium</span><b style="font-family:'Barlow';font-weight:500">The arrow evokes fire and evolution.</b></div>
+          <div><span class="mono mute">600 / SemiBold</span><b style="font-family:'Barlow';font-weight:600">The arrow evokes fire and evolution.</b></div>
+          <div><span class="mono mute">700 / Bold</span><b style="font-family:'Barlow';font-weight:700">The arrow evokes fire and evolution.</b></div>
+        </div>
+        <div class="charset" style="font-family:'Barlow'">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>abcdefghijklmnopqrstuvwxyz<br/>0123456789 &amp; @ # $ € . , ; : ! ?</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- JetBrains Mono -->
+    <div class="typeblock">
+      <aside>
+        <div class="kicker">D — Labels &amp; Data</div>
+        <div class="font-name" style="font-family:'JetBrains Mono';font-weight:700">JetBrains&nbsp;Mono</div>
+        <p class="font-desc">Monospace for <b>references, codes, classification tables, logs</b> and any structured data. Always uppercase with 0.12em tracking for labels — size between 10 and 13 px.</p>
+        <div class="pillrow">
+          <span class="pill"><span class="sw" style="background:var(--orange)"></span>400 / 700</span>
+          <span class="pill">Apache 2.0</span>
+        </div>
+      </aside>
+      <div class="specimen">
+        <div class="big-aa" style="font-family:'JetBrains Mono';font-weight:700;color:var(--orange)">Aa</div>
+        <div class="weights">
+          <div><span class="mono mute">400 / Regular</span><b style="font-family:'JetBrains Mono';font-weight:400">REF · PSV-PSE-001 / 2026</b></div>
+          <div><span class="mono mute">700 / Bold</span><b style="font-family:'JetBrains Mono';font-weight:700">REF · PSV-PSE-001 / 2026</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Hierarchy -->
+    <div class="kicker">Software typographic hierarchy</div>
+    <div class="hierarchy">
+      <div class="hrow"><span class="mono mute">Display · 80 / B.Cond. 900</span><div class="h1" style="font-family:'Barlow Condensed';font-weight:900;text-transform:uppercase;letter-spacing:0">Classify the risks.</div></div>
+      <div class="hrow"><span class="mono mute">H1 · 48 / B.Cond. 800</span><div class="h2" style="font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase">Prevention Module</div></div>
+      <div class="hrow"><span class="mono mute">H2 · 28 / Barlow 700</span><div class="h3" style="font-family:'Barlow';font-weight:700">Chemical risk assessment</div></div>
+      <div class="hrow"><span class="mono mute">Lead · 20 / Barlow 500</span><div class="lead" style="font-family:'Barlow';font-weight:500">Lead sentence placed right after the title — short, clear, no padding.</div></div>
+      <div class="hrow"><span class="mono mute">Body · 15 / Barlow 400</span><div class="body" style="font-family:'Barlow';font-weight:400">Standard paragraph in the software and the documentation. Line-height 1.55, bold reserved for scanning. Domain abbreviations (PSE, HSE, ERP) stay in lowercase outside of titles.</div></div>
+      <div class="hrow"><span class="mono mute">Caption · 13 / Barlow 500</span><div class="cap" style="font-family:'Barlow';font-weight:500">Technical caption, figure note, form label.</div></div>
+      <div class="hrow"><span class="mono mute">Label · 11 / JBM 500</span><div class="mono" style="font-size:11px">REF · PSV-PSE-001 / SECTION-07 / 2026</div></div>
+    </div>
+  </div>
+  <style>
+    .typeblock{display:grid;grid-template-columns:300px 1fr;gap:48px}
+    @media (max-width:880px){.typeblock{grid-template-columns:1fr}}
+    .font-name{font-size:48px;font-weight:700;letter-spacing:-0.02em;margin:14px 0 16px}
+    .font-desc{max-width:34ch;color:var(--navy);opacity:.78;font-size:15px;line-height:1.55}
+    .pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+    .big-aa{font-size:clamp(140px,18vw,260px);line-height:.9;letter-spacing:-0.04em;color:var(--orange)}
+    .weights{display:flex;flex-direction:column;gap:10px;margin-top:32px;border-top:1px solid var(--rule-soft);padding-top:24px}
+    .weights > div{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:baseline}
+    .weights b{font-weight:inherit;font-size:22px;letter-spacing:-0.01em}
+    .charset{margin-top:32px;font-size:18px;letter-spacing:.04em;line-height:1.7;color:var(--navy);opacity:.7}
+
+    .hierarchy{display:flex;flex-direction:column;gap:18px;margin-top:18px;border-top:1px solid var(--rule-soft);padding-top:24px}
+    .hrow{display:grid;grid-template-columns:120px 1fr;gap:32px;align-items:baseline}
+    .hrow .h1{font-size:64px;font-weight:800;letter-spacing:-0.025em;line-height:1}
+    .hrow .h2{font-size:44px;font-weight:700;letter-spacing:-0.02em;line-height:1.05}
+    .hrow .h3{font-size:26px;font-weight:600;letter-spacing:-0.01em}
+    .hrow .lead{font-size:20px;line-height:1.5;max-width:60ch}
+    .hrow .body{font-size:16px;line-height:1.55;max-width:62ch;color:var(--navy);opacity:.9}
+    .hrow .cap{font-size:13px;font-weight:500}
+  </style>
+</section>
+
+<!-- ============================================================
+08 — APPLICATIONS
+============================================================ -->
+<section data-screen-label="08 Applications">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">08 — Applications</div>
+      <div>
+        <h2 class="section-title">The brand<br/>in context.</h2>
+        <p class="section-sub">Canonical application examples — stationery, web, social media, signage. Every composition respects the grid, colors and clear space defined in the previous sections.</p>
+      </div>
+    </header>
+
+    <!-- Business cards -->
+    <div class="kicker">A — Business card (85 × 55 mm)</div>
+    <div class="grid-2" style="margin-top:16px;gap:24px">
+      <div class="card-mock front">
+        <div class="card-corner mono">PSV — 01</div>
+        <div data-logo="mark" style="width:80px"></div>
+        <div class="card-foot">
+          <div class="card-name">Jeanne Moreau</div>
+          <div class="card-role">Managing Director</div>
+          <div class="card-contact mono">jeanne@psevo.com<br/>+33 1 23 45 67 89</div>
+        </div>
+      </div>
+      <div class="card-mock back">
+        <div data-logo="logo" data-variant="mono-paper" style="width:78%"></div>
+      </div>
+    </div>
+
+    <!-- Web hero -->
+    <div class="kicker" style="margin-top:64px">B — Website — home</div>
+    <div class="browser">
+      <div class="browser-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <div class="url mono">psevo.com</div>
+      </div>
+      <div class="browser-body">
+        <header class="b-nav">
+          <div data-logo="logo" style="width:120px"></div>
+          <nav class="b-links">
+            <span>Modules</span><span>Method</span><span>Compliance</span><span>Contact</span>
+          </nav>
+          <button class="b-cta">Get started</button>
+        </header>
+        <div class="b-hero">
+          <div class="b-eyebrow mono">— HSE Platform · PSE Classification</div>
+          <h1 class="b-h1">Classify<br/>the risks,<br/><em>protect.</em></h1>
+          <p class="b-lede">PSEVO supports HSE teams through the classification of Prevention·Health·Environment risks — from initial assessment to action plan.</p>
+          <div class="b-actions">
+            <button class="b-cta">Request a demo →</button>
+            <button class="b-ghost">Documentation</button>
+          </div>
+        </div>
+        <div class="b-mark" aria-hidden="true"><div data-logo="mark" data-variant="mono-orange" style="width:380px;opacity:.95"></div></div>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="kicker" style="margin-top:64px">C — Avatar &amp; banner</div>
+    <div class="social">
+      <div class="cover-banner">
+        <div data-logo="logo" data-variant="reverse" style="width:280px"></div>
+        <div class="banner-mark" aria-hidden="true"><div data-logo="mark" style="width:520px;opacity:.07"></div></div>
+      </div>
+      <div class="avatar-row">
+        <div class="avatar"><div data-logo="mark" data-variant="mono-paper" style="width:60%"></div></div>
+        <div class="avatar light"><div data-logo="mark" style="width:60%"></div></div>
+        <div class="avatar paper"><div data-logo="mark" data-variant="mono-navy" style="width:60%"></div></div>
+        <div class="handle">
+          <div class="hand-name" style="font-family:var(--font-display);font-weight:800;text-transform:uppercase;letter-spacing:.01em;font-size:24px">PSEVO</div>
+          <div class="hand-tag mono">@psevo · psevo.com</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stationery -->
+    <div class="kicker" style="margin-top:64px">D — A4 letterhead</div>
+    <div class="grid-2" style="gap:24px;align-items:flex-start">
+      <div class="letter">
+        <header class="letter-head">
+          <div data-logo="logo" style="width:120px"></div>
+          <div class="letter-meta mono">
+            <span>PSEVO LTD</span>
+            <span>12 Precision Street</span>
+            <span>London EC1 · psevo.com</span>
+          </div>
+        </header>
+        <div class="letter-body">
+          <div class="mono mute" style="margin-bottom:12px">London, May 17, 2026</div>
+          <p style="font-size:13px;line-height:1.6">To the attention of Ms. Dupont,</p>
+          <p style="font-size:13px;line-height:1.6">Please find enclosed, for your review, the full set of materials for the project referenced in the margin. The detailed deliverables and indicative schedule are attached.</p>
+          <p style="font-size:13px;line-height:1.6">Best regards,</p>
+          <p style="font-size:13px;line-height:1.6"><b>Jeanne Moreau</b><br/>Managing Director</p>
+        </div>
+        <footer class="letter-foot mono">PSV-BG-01 · Guidelines v1.0 · Page 1/1</footer>
+      </div>
+      <div class="letter" style="background:var(--navy);color:var(--paper)">
+        <header class="letter-head" style="border-color:rgba(255,255,255,.15)">
+          <div data-logo="logo" data-variant="reverse" style="width:120px"></div>
+          <div class="letter-meta mono" style="color:rgba(255,255,255,.6)">
+            <span>PSEVO LTD</span>
+            <span>12 Precision Street</span>
+            <span>London EC1 · psevo.com</span>
+          </div>
+        </header>
+        <div class="letter-body" style="opacity:.9">
+          <div class="mono" style="color:var(--orange);margin-bottom:24px">— HSE Edition</div>
+          <div style="font-family:var(--font-display);font-size:48px;font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.95;text-wrap:balance">Master the risk,<br/>anticipate the evolution.</div>
+          <p style="font-size:13px;line-height:1.6;margin-top:32px;max-width:42ch;opacity:.8">Dark variant for editorial communications, presentations and front covers.</p>
+        </div>
+        <footer class="letter-foot mono" style="color:rgba(255,255,255,.5);border-color:rgba(255,255,255,.15)">PSV-BG-01 · DARK EDITION</footer>
+      </div>
+    </div>
+  </div>
+  <style>
+    /* Business cards */
+    .card-mock{aspect-ratio:85/55;border-radius:6px;padding:24px;position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 30px 60px -30px rgba(14,27,54,.35), 0 2px 4px rgba(14,27,54,.06)}
+    .card-mock.front{background:var(--paper-2)}
+    .card-mock.back{background:var(--navy);display:grid;place-items:center}
+    .card-corner{position:absolute;top:16px;right:20px;color:var(--orange);font-size:10px;letter-spacing:.16em}
+    .card-name{font-family:var(--font-display);font-weight:800;text-transform:uppercase;letter-spacing:.005em;font-size:22px;margin-top:4px;color:var(--navy)}
+    .card-role{font-size:13px;color:var(--navy);opacity:.7;margin-top:2px}
+    .card-contact{margin-top:14px;font-size:10px;line-height:1.6;letter-spacing:.06em;color:var(--navy);opacity:.8;text-transform:none}
+
+    /* Browser mockup */
+    .browser{margin-top:16px;border-radius:8px;overflow:hidden;background:var(--paper-2);box-shadow:0 40px 80px -40px rgba(14,27,54,.35);position:relative}
+    .browser-bar{background:#e3ddd2;padding:12px 16px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--rule-soft)}
+    .browser-bar .dot{width:11px;height:11px;border-radius:50%;background:#cfc7b8;display:inline-block}
+    .browser-bar .dot.r{background:#ED6B5C}.browser-bar .dot.y{background:#F5BE4F}.browser-bar .dot.g{background:#62C654}
+    .browser-bar .url{margin-left:18px;background:rgba(14,27,54,.06);padding:5px 14px;border-radius:999px;color:var(--navy);opacity:.7;font-size:11px}
+    .browser-body{background:var(--paper);padding:32px 48px 80px;position:relative;min-height:520px;overflow:hidden}
+    .b-nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0 32px;border-bottom:1px solid var(--rule-soft)}
+    .b-links{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--navy)}
+    .b-cta{background:var(--orange);color:#fff;border:0;padding:10px 18px;border-radius:4px;font-family:inherit;font-weight:600;font-size:14px;cursor:pointer}
+    .b-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);padding:10px 18px;border-radius:4px;font-family:inherit;font-weight:600;font-size:14px;cursor:pointer}
+    .b-hero{padding:64px 0 0;max-width:60%;position:relative;z-index:2}
+    .b-eyebrow{color:var(--orange);margin-bottom:20px}
+    .b-h1{font-family:var(--font-display);font-size:88px;line-height:.9;font-weight:900;text-transform:uppercase;letter-spacing:.005em;margin:0;color:var(--navy)}
+    .b-h1 em{font-style:normal;color:var(--orange)}
+    .b-lede{margin-top:24px;font-size:18px;line-height:1.5;max-width:42ch;color:var(--navy);opacity:.8}
+    .b-actions{margin-top:32px;display:flex;gap:12px}
+    .b-mark{position:absolute;right:-60px;bottom:-60px;z-index:1;opacity:.95}
+
+    /* Social */
+    .social{margin-top:16px}
+    .cover-banner{background:var(--orange);height:240px;border-radius:8px;padding:48px;display:flex;align-items:center;justify-content:flex-start;position:relative;overflow:hidden}
+    .banner-mark{position:absolute;right:-40px;top:-40px;mix-blend-mode:multiply}
+    .avatar-row{display:flex;align-items:center;gap:18px;margin-top:24px}
+    .avatar{width:96px;height:96px;border-radius:50%;background:var(--navy);display:grid;place-items:center;flex:0 0 auto;border:4px solid var(--paper);box-shadow:0 8px 24px -8px rgba(14,27,54,.3)}
+    .avatar.light{background:var(--orange)}
+    .avatar.paper{background:var(--paper-2)}
+    .handle{margin-left:8px}
+    .hand-name{font-size:22px;font-weight:700;letter-spacing:-0.01em}
+    .hand-tag{color:var(--mute);margin-top:2px}
+
+    /* Letterhead */
+    .letter{aspect-ratio:1/1.414;background:var(--paper-2);border-radius:6px;padding:36px;display:flex;flex-direction:column;box-shadow:0 30px 60px -30px rgba(14,27,54,.35);overflow:hidden}
+    .letter-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--rule-soft);padding-bottom:20px}
+    .letter-meta{display:flex;flex-direction:column;gap:2px;text-align:right;color:var(--mute);font-size:9px;letter-spacing:.1em}
+    .letter-body{flex:1;padding:32px 0;display:flex;flex-direction:column;gap:14px}
+    .letter-foot{border-top:1px solid var(--rule-soft);padding-top:14px;color:var(--mute);font-size:9px}
+  </style>
+</section>
+
+<!-- ============================================================
+09 — COLOPHON
+============================================================ -->
+<section data-screen-label="09 Colophon" style="padding-bottom:160px">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-num">09 — Colophon</div>
+      <div>
+        <h2 class="section-title">End.</h2>
+        <p class="section-sub">These guidelines are a framework — they do not replace judgement. For any case not covered, contact the PSEVO identity team before producing.</p>
+      </div>
+    </header>
+
+    <div class="grid-3">
+      <div>
+        <div class="kicker">Contact</div>
+        <p style="margin-top:8px"><b>brand@psevo.com</b><br/>+33 1 23 45 67 89</p>
+      </div>
+      <div>
+        <div class="kicker">Source files</div>
+        <p style="margin-top:8px"><b>psevo.com/brand</b><br/>SVG · PNG · PDF · AI</p>
+      </div>
+      <div>
+        <div class="kicker">Version</div>
+        <p style="margin-top:8px"><b>Guidelines v1.0</b><br/>May 2026 · Ref. PSV-BG-01</p>
+      </div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:96px;border-top:1px solid var(--rule-soft);padding-top:32px">
+      <div data-logo="logo" style="width:240px"></div>
+      <div class="mono mute">© PSEVO · 2026 — All rights reserved.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+TWEAKS PANEL
+============================================================ -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<div id="tweaks-root"></div>
+<script type="text/babel">
+// ── Tweaks panel (inlined) ───────────────────────────────────────────────────
+
+const __TWEAKS_STYLE = `
+  .twk-panel{position:fixed;right:16px;bottom:16px;z-index:2147483646;width:280px;
+    max-height:calc(100vh - 32px);display:flex;flex-direction:column;
+    transform:scale(var(--dc-inv-zoom,1));transform-origin:bottom right;
+    background:rgba(250,249,247,.78);color:#29261b;
+    -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+    border:.5px solid rgba(255,255,255,.6);border-radius:14px;
+    box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 12px 40px rgba(0,0,0,.18);
+    font:11.5px/1.4 ui-sans-serif,system-ui,-apple-system,sans-serif;overflow:hidden}
+  .twk-hd{display:flex;align-items:center;justify-content:space-between;
+    padding:10px 8px 10px 14px;cursor:move;user-select:none}
+  .twk-hd b{font-size:12px;font-weight:600;letter-spacing:.01em}
+  .twk-x{appearance:none;border:0;background:transparent;color:rgba(41,38,27,.55);
+    width:22px;height:22px;border-radius:6px;cursor:default;font-size:13px;line-height:1}
+  .twk-x:hover{background:rgba(0,0,0,.06);color:#29261b}
+  .twk-body{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px;
+    overflow-y:auto;overflow-x:hidden;min-height:0;
+    scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.15) transparent}
+  .twk-row{display:flex;flex-direction:column;gap:5px}
+  .twk-row-h{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+  .twk-lbl{display:flex;justify-content:space-between;align-items:baseline;color:rgba(41,38,27,.72)}
+  .twk-lbl>span:first-child{font-weight:500}
+  .twk-sect{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:rgba(41,38,27,.45);padding:10px 0 0}
+  .twk-sect:first-child{padding-top:0}
+  .twk-seg{position:relative;display:flex;padding:2px;border-radius:8px;
+    background:rgba(0,0,0,.06);user-select:none}
+  .twk-seg-thumb{position:absolute;top:2px;bottom:2px;border-radius:6px;
+    background:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.12);
+    transition:left .15s cubic-bezier(.3,.7,.4,1),width .15s}
+  .twk-seg button{appearance:none;position:relative;z-index:1;flex:1;border:0;
+    background:transparent;color:inherit;font:inherit;font-weight:500;min-height:22px;
+    border-radius:6px;cursor:default;padding:4px 6px;line-height:1.2}
+  .twk-toggle{position:relative;width:32px;height:18px;border:0;border-radius:999px;
+    background:rgba(0,0,0,.15);transition:background .15s;cursor:default;padding:0}
+  .twk-toggle[data-on="1"]{background:#34c759}
+  .twk-toggle i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;
+    background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+  .twk-toggle[data-on="1"] i{transform:translateX(14px)}
+  .twk-chips{display:flex;gap:6px}
+  .twk-chip{position:relative;appearance:none;flex:1;min-width:0;height:46px;
+    padding:0;border:0;border-radius:6px;overflow:hidden;cursor:default;
+    box-shadow:0 0 0 .5px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.06);
+    transition:transform .12s cubic-bezier(.3,.7,.4,1),box-shadow .12s}
+  .twk-chip:hover{transform:translateY(-1px);
+    box-shadow:0 0 0 .5px rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.12)}
+  .twk-chip[data-on="1"]{box-shadow:0 0 0 1.5px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.15)}
+  .twk-chip>span{position:absolute;top:0;bottom:0;right:0;width:34%;
+    display:flex;flex-direction:column;box-shadow:-1px 0 0 rgba(0,0,0,.1)}
+  .twk-chip>span>i{flex:1;box-shadow:0 -1px 0 rgba(0,0,0,.1)}
+  .twk-chip>span>i:first-child{box-shadow:none}
+  .twk-chip svg{position:absolute;top:6px;left:6px;width:13px;height:13px;
+    filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+`;
+
+function useTweaks(defaults) {
+  const [values, setValues] = React.useState(defaults);
+  const setTweak = React.useCallback((keyOrEdits, val) => {
+    const edits = typeof keyOrEdits === 'object' && keyOrEdits !== null
+      ? keyOrEdits : { [keyOrEdits]: val };
+    setValues((prev) => ({ ...prev, ...edits }));
+    window.parent.postMessage({ type: '__edit_mode_set_keys', edits }, '*');
+    window.dispatchEvent(new CustomEvent('tweakchange', { detail: edits }));
+  }, []);
+  return [values, setTweak];
+}
+
+function TweaksPanel({ title = 'Tweaks', children }) {
+  const [open, setOpen] = React.useState(false);
+  const dragRef = React.useRef(null);
+  const offsetRef = React.useRef({ x: 16, y: 16 });
+  const PAD = 16;
+
+  const clampToViewport = React.useCallback(() => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const w = panel.offsetWidth, h = panel.offsetHeight;
+    const maxRight = Math.max(PAD, window.innerWidth - w - PAD);
+    const maxBottom = Math.max(PAD, window.innerHeight - h - PAD);
+    offsetRef.current = {
+      x: Math.min(maxRight, Math.max(PAD, offsetRef.current.x)),
+      y: Math.min(maxBottom, Math.max(PAD, offsetRef.current.y)),
+    };
+    panel.style.right = offsetRef.current.x + 'px';
+    panel.style.bottom = offsetRef.current.y + 'px';
+  }, []);
+
+  React.useEffect(() => {
+    if (!open) return;
+    clampToViewport();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(clampToViewport) : null;
+    if (ro) { ro.observe(document.documentElement); return () => ro.disconnect(); }
+    window.addEventListener('resize', clampToViewport);
+    return () => window.removeEventListener('resize', clampToViewport);
+  }, [open, clampToViewport]);
+
+  React.useEffect(() => {
+    const onMsg = (e) => {
+      const t = e?.data?.type;
+      if (t === '__activate_edit_mode') setOpen(true);
+      else if (t === '__deactivate_edit_mode') setOpen(false);
+    };
+    window.addEventListener('message', onMsg);
+    window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+    return () => window.removeEventListener('message', onMsg);
+  }, []);
+
+  const dismiss = () => {
+    setOpen(false);
+    window.parent.postMessage({ type: '__edit_mode_dismissed' }, '*');
+  };
+
+  const onDragStart = (e) => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const r = panel.getBoundingClientRect();
+    const sx = e.clientX, sy = e.clientY;
+    const startRight = window.innerWidth - r.right;
+    const startBottom = window.innerHeight - r.bottom;
+    const move = (ev) => {
+      offsetRef.current = {
+        x: startRight - (ev.clientX - sx),
+        y: startBottom - (ev.clientY - sy),
+      };
+      clampToViewport();
+    };
+    const up = () => {
+      window.removeEventListener('mousemove', move);
+      window.removeEventListener('mouseup', up);
+    };
+    window.addEventListener('mousemove', move);
+    window.addEventListener('mouseup', up);
+  };
+
+  if (!open) return null;
+  return (
+    <>
+      <style>{__TWEAKS_STYLE}</style>
+      <div ref={dragRef} className="twk-panel"
+           style={{ right: offsetRef.current.x, bottom: offsetRef.current.y }}>
+        <div className="twk-hd" onMouseDown={onDragStart}>
+          <b>{title}</b>
+          <button className="twk-x" onMouseDown={(e) => e.stopPropagation()} onClick={dismiss}>✕</button>
+        </div>
+        <div className="twk-body">{children}</div>
+      </div>
+    </>
+  );
+}
+
+function TweakSection({ label, children }) {
+  return (
+    <>
+      <div className="twk-sect">{label}</div>
+      {children}
+    </>
+  );
+}
+
+function TweakRow({ label, children }) {
+  return (
+    <div className="twk-row">
+      <div className="twk-lbl"><span>{label}</span></div>
+      {children}
+    </div>
+  );
+}
+
+function TweakToggle({ label, value, onChange }) {
+  return (
+    <div className="twk-row twk-row-h">
+      <div className="twk-lbl"><span>{label}</span></div>
+      <button type="button" className="twk-toggle" data-on={value ? '1' : '0'}
+              role="switch" aria-checked={!!value}
+              onClick={() => onChange(!value)}><i /></button>
+    </div>
+  );
+}
+
+function TweakRadio({ label, value, options, onChange }) {
+  const trackRef = React.useRef(null);
+  const [dragging, setDragging] = React.useState(false);
+  const valueRef = React.useRef(value);
+  valueRef.current = value;
+  const opts = options.map((o) => (typeof o === 'object' ? o : { value: o, label: o }));
+  const idx = Math.max(0, opts.findIndex((o) => o.value === value));
+  const n = opts.length;
+
+  const segAt = (clientX) => {
+    const r = trackRef.current.getBoundingClientRect();
+    const i = Math.floor(((clientX - r.left - 2) / (r.width - 4)) * n);
+    return opts[Math.max(0, Math.min(n - 1, i))].value;
+  };
+
+  const onPointerDown = (e) => {
+    setDragging(true);
+    const v0 = segAt(e.clientX);
+    if (v0 !== valueRef.current) onChange(v0);
+    const move = (ev) => { if (trackRef.current) { const v = segAt(ev.clientX); if (v !== valueRef.current) onChange(v); } };
+    const up = () => { setDragging(false); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
+
+  return (
+    <TweakRow label={label}>
+      <div ref={trackRef} role="radiogroup" onPointerDown={onPointerDown}
+           className={dragging ? 'twk-seg dragging' : 'twk-seg'}>
+        <div className="twk-seg-thumb"
+             style={{ left: `calc(2px + ${idx} * (100% - 4px) / ${n})`, width: `calc((100% - 4px) / ${n})` }} />
+        {opts.map((o) => (
+          <button key={o.value} type="button" role="radio" aria-checked={o.value === value}>{o.label}</button>
+        ))}
+      </div>
+    </TweakRow>
+  );
+}
+
+function __twkIsLight(hex) {
+  const h = String(hex).replace('#', '');
+  const x = h.length === 3 ? h.replace(/./g, (c) => c + c) : h.padEnd(6, '0');
+  const n = parseInt(x.slice(0, 6), 16);
+  if (Number.isNaN(n)) return true;
+  const r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  return r * 299 + g * 587 + b * 114 > 148000;
+}
+
+function TweakColor({ label, value, options, onChange }) {
+  const key = (o) => String(JSON.stringify(o)).toLowerCase();
+  const cur = key(value);
+  return (
+    <TweakRow label={label}>
+      <div className="twk-chips" role="radiogroup">
+        {options.map((o, i) => {
+          const colors = Array.isArray(o) ? o : [o];
+          const [hero, ...rest] = colors;
+          const sup = rest.slice(0, 4);
+          const on = key(o) === cur;
+          return (
+            <button key={i} type="button" className="twk-chip" role="radio"
+                    aria-checked={on} data-on={on ? '1' : '0'}
+                    style={{ background: hero }} onClick={() => onChange(o)}>
+              {sup.length > 0 && <span>{sup.map((c, j) => <i key={j} style={{ background: c }} />)}</span>}
+              {on && (
+                <svg viewBox="0 0 14 14" aria-hidden="true">
+                  <path d="M3 7.2 5.8 10 11 4.2" fill="none" strokeWidth="2.2"
+                        strokeLinecap="round" strokeLinejoin="round"
+                        stroke={__twkIsLight(hero) ? 'rgba(0,0,0,.78)' : '#fff'} />
+                </svg>
+              )}
+            </button>
+          );
+        })}
+      </div>
+    </TweakRow>
+  );
+}
+
+// ── Palette utilities ────────────────────────────────────────────────────────
+
+function hexToRgba(hex, a) {
+  const h = hex.replace('#', '');
+  const v = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+  const n = parseInt(v, 16);
+  return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${a})`;
+}
+
+function shade(hex, amt) {
+  const h = hex.replace('#', '');
+  const v = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+  let r = parseInt(v.slice(0,2),16), g = parseInt(v.slice(2,4),16), b = parseInt(v.slice(4,6),16);
+  r = Math.max(0, Math.min(255, Math.round(r + 255 * amt)));
+  g = Math.max(0, Math.min(255, Math.round(g + 255 * amt)));
+  b = Math.max(0, Math.min(255, Math.round(b + 255 * amt)));
+  return '#' + [r,g,b].map(x => x.toString(16).padStart(2,'0')).join('');
+}
+
+function applyPalette(p) {
+  const [orange, navy, paper] = p;
+  const r = document.documentElement.style;
+  r.setProperty('--orange', orange);
+  r.setProperty('--navy', navy);
+  r.setProperty('--paper', paper);
+  r.setProperty('--paper-2', shade(paper, -0.04));
+  r.setProperty('--ink', navy);
+  r.setProperty('--rule-soft', hexToRgba(navy, .12));
+}
+
+// ── App ──────────────────────────────────────────────────────────────────────
+
+const PSEVO_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "palette": ["#FF2D0A", "#0B132B", "#F4F1EC"],
+  "showGrid": false,
+  "wordmarkFont": "Barlow"
+}/*EDITMODE-END*/;
+
+function App() {
+  const [t, setTweak] = useTweaks(PSEVO_DEFAULTS);
+
+  React.useEffect(() => { applyPalette(t.palette); }, [t.palette]);
+
+  React.useEffect(() => {
+    document.body.classList.toggle('show-grid', !!t.showGrid);
+  }, [t.showGrid]);
+
+  React.useEffect(() => {
+    document.documentElement.style.setProperty('--font-body', `'${t.wordmarkFont}', system-ui, sans-serif`);
+    document.body.style.fontFamily = `'${t.wordmarkFont}', system-ui, sans-serif`;
+  }, [t.wordmarkFont]);
+
+  return (
+    <TweaksPanel title="Guidelines — Tweaks">
+      <TweakSection label="Palette" />
+      <TweakColor
+        label="Signature colors"
+        value={t.palette}
+        options={[
+          ["#FF2D0A","#0B132B","#F4F1EC"],
+          ["#FF6A1A","#101010","#F5F1EA"],
+          ["#E11D48","#0B1220","#F4F1EC"],
+          ["#FFB02E","#0B132B","#F4F1EC"],
+          ["#1FB36A","#0B132B","#F1EFE8"],
+          ["#3056F5","#0A0F1F","#F4F2EC"],
+          ["#E63946","#1D3557","#F1FAEE"],
+          ["#FB7185","#1F1A24","#F8F2EE"]
+        ]}
+        onChange={(v) => setTweak('palette', v)}
+      />
+      <TweakSection label="Typography" />
+      <TweakRadio
+        label="Body font"
+        value={t.wordmarkFont}
+        options={["Barlow","Oxanium"]}
+        onChange={(v) => setTweak('wordmarkFont', v)}
+      />
+      <TweakSection label="Display" />
+      <TweakToggle
+        label="Background grid"
+        value={t.showGrid}
+        onChange={(v) => setTweak('showGrid', v)}
+      />
+    </TweaksPanel>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('tweaks-root')).render(<App/>);
+
+// Auto-print: wait for fonts + logos, then open print dialog
+(async () => {
+  try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch(e){}
+  await new Promise(r => setTimeout(r, 900));
+  window.print();
+})();
+</script>
+
+<style>
+  body.show-grid section{
+    background-image:
+      linear-gradient(to right, rgba(14,27,54,.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(14,27,54,.05) 1px, transparent 1px);
+    background-size:8px 8px;
+  }
+  @page { size: A4 landscape; margin: 0; }
+  @media print {
+    html, body {
+      background: #F4F1EC !important;
+      width: 297mm !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-size: 12px;
+    }
+    .twk-panel, #tweaks-root { display: none !important; }
+
+    body > section {
+      page-break-before: always;
+      break-before: page;
+      page-break-after: always;
+      break-after: page;
+      padding: 14mm 16mm !important;
+      width: 297mm !important;
+      min-height: 210mm !important;
+      max-height: 210mm !important;
+      box-sizing: border-box !important;
+      border-top: 0 !important;
+      overflow: hidden !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: flex-start !important;
+    }
+    body > section:first-of-type { page-break-before: auto; break-before: auto; }
+    body > section:last-of-type { page-break-after: auto; break-after: auto; }
+
+    .wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+
+    .cover { padding: 14mm 16mm !important; min-height: 210mm !important; }
+    .cover-title { font-size: 92px !important; line-height: .9 !important; }
+    .cover-lede { font-size: 14px !important; max-width: 56ch !important; }
+    .cover-mark { width: 36vw !important; max-width: 280px !important; }
+    .cover-body { padding: 4vh 0 !important; }
+
+    .section-head { grid-template-columns: 90px 1fr !important; margin-bottom: 16px !important; }
+    .section-title { font-size: 46px !important; line-height: .95 !important; }
+    .section-sub { font-size: 12px !important; margin-top: 8px !important; max-width: 80ch !important; }
+
+    .grid-2, .grid-3, .grid-4 { gap: 10px !important; }
+    .logo-stage { padding: 30px 24px !important; }
+    .logo-stage svg { width: min(420px, 70%) !important; }
+    .swatch { min-height: 110px !important; padding: 14px !important; }
+    .swatch.big { min-height: 170px !important; padding: 18px !important; }
+    .swatch .sw-name { font-size: 22px !important; }
+    .swatch.big .sw-name { font-size: 28px !important; }
+    .swatch .sw-vals { gap: 6px 14px !important; margin-top: 10px !important; font-size: 9px !important; }
+    .swatch .sw-vals.sm { margin-top: 6px !important; }
+    .bar { height: 38px !important; }
+    .bar span { font-size: 9px !important; padding: 0 10px !important; }
+
+    .typeblock { grid-template-columns: 220px 1fr !important; gap: 24px !important; }
+    .font-name { font-size: 32px !important; margin: 6px 0 8px !important; }
+    .font-desc { font-size: 11px !important; line-height: 1.4 !important; }
+    .big-aa { font-size: 130px !important; }
+    .weights { margin-top: 14px !important; padding-top: 12px !important; gap: 4px !important; }
+    .weights > div { grid-template-columns: 110px 1fr !important; gap: 14px !important; }
+    .weights b { font-size: 16px !important; }
+    .charset { margin-top: 14px !important; font-size: 13px !important; line-height: 1.5 !important; }
+    .divider { margin: 22px 0 !important; }
+
+    .hierarchy { gap: 8px !important; margin-top: 6px !important; padding-top: 12px !important; }
+    .hrow { grid-template-columns: 110px 1fr !important; gap: 16px !important; }
+    .hrow .h1 { font-size: 38px !important; }
+    .hrow .h2 { font-size: 28px !important; }
+    .hrow .h3 { font-size: 18px !important; }
+    .hrow .lead { font-size: 14px !important; }
+    .hrow .body { font-size: 12px !important; }
+
+    .dont-stage { min-height: 95px !important; padding: 22px 16px !important; }
+    .dont figcaption { font-size: 11px !important; margin-top: 6px !important; }
+
+    .browser, .card-mock, .letter, .cover-banner { box-shadow: none !important; }
+    .browser-body { min-height: 320px !important; padding: 18px 26px 36px !important; }
+    .b-hero { padding: 18px 0 0 !important; }
+    .b-h1 { font-size: 48px !important; }
+    .b-lede { font-size: 12px !important; margin-top: 10px !important; }
+    .letter { aspect-ratio: auto !important; height: auto !important; padding: 18px !important; }
+    .letter-body { padding: 14px 0 !important; gap: 8px !important; }
+    .cover-banner { height: 130px !important; padding: 20px !important; }
+    .avatar { width: 64px !important; height: 64px !important; }
+
+    .kicker { font-size: 9px !important; }
+    h3 { font-size: 14px !important; }
+    figure, .swatch, .typeblock, .card-mock, .browser, .letter, .logo-stage, .cover-banner, .hrow, .dont { page-break-inside: avoid; break-inside: avoid; }
+    .section-head { page-break-after: avoid; break-after: avoid; }
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+
+</body>
+</html>
